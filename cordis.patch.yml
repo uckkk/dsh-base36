@@ -1,0 +1,3 @@
+- insert:
+    - id: base36
+      name: 'dsh-base36'
